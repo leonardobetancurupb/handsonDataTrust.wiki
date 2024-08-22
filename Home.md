@@ -36,22 +36,21 @@ The project is organized as follows:
    ```bash
    git clone https://github.com/leonardobetancurupb/handsonDataTrust.git
    cd handsonDataTrust
-```
-
+   ```
 
 2. **Build and run the containers**:
-```bash
+   ```bash
    sudo docker compose up -d --build
-```
+   ```
 
 3. **Set up the environment and Scripts**:
-```bash
+   ```bash
    cd scripts
    sudo apt install python3-venv
    python3 -m venv myenv
    source myenv/bin/activate
    pip install -r requirements.txt
-```
+   ```
 
 4. **Access the application**:
 Open your web browser and go to http://localhost:80 to see the application running.
