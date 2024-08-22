@@ -20,11 +20,11 @@ The application uses a modern architecture that integrates various technologies 
 ## **Project Structure**
 The project is organized as follows:
 
-- **/backend/**: Contains the backend code developed in Django.
-- **/blockchain/**: Implementation of the blockchain layer for the platform.
-- **/database/**: Configuration and scripts related to the NoSQL database.
-- **/docker/**: Docker and Docker Compose configuration files.
-- **/docs/**: Documentation and additional resources.
+- **/audit/**: Implementation of the blockchain layer for the platform.
+- **/backend/**: Django app for backend module and configuration and scripts related to the NoSQL database.
+- **/frontend/**: GUI.
+- **/verify/**: Check when a policy expired.
+- **/script/**: Populate the database.
 
 ## **Getting Started**
 ### **Prerequisites**
