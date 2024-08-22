@@ -51,6 +51,11 @@ The project is organized as follows:
    source myenv/bin/activate
    pip install -r requirements.txt
    ```
+   You need to change the url to your domain or ip in line 12 of the populate_data.py file
+
+   ```bash
+   python populate_data.py
+   ```
 
 4. **Access the application**:
 Open your web browser and go to http://localhost:80 to see the application running.
