@@ -57,7 +57,7 @@ The workflow when making an http request to an endpoint consists of the followin
 
 ## Models
 
-![alt text](img/image.png)
+
 
 1. **CustomerUser:** Model which defines the parameters that user has, regardless of the role assigned.
 2. **Holder:** Model which defines the parameters that will have a user who registers with the owner role
@@ -72,14 +72,13 @@ The workflow when making an http request to an endpoint consists of the followin
 
 ## Serializers
 
-![alt text](img/image-1.png)
 
 Each of the serializers contains the pointer to the model attributes it indicates. That is, if the serializer is from the owner, this
 It's going to point to the attributes of that model.
 
 ## Permissions
 
-![alt text](img/image-2.png)
+
 
 The decorators will restrict each function of the views to users with the specified role, this is detected through the token they send when calling the backend endpoint.
 
@@ -87,7 +86,6 @@ The decorators will restrict each function of the views to users with the specif
 
 ### Functions
 
-![alt text](img/image-3.png)
 
 1. **verifyDate:** function in charge of verifying those policies that have met their expiration date in order to eliminate it, and subsequently, eliminate it from the consumer authorizations and also eliminate the data uploaded by the owners who have registered that policy.
 2. **saveData:** It is responsible for storing in the file system of the Backend container, in the path /holder/{idHolder}/schema/{filename} the file that the owner uploaded, and also uploading the corresponding information of that file to the data collection. . Verify that the file to be uploaded corresponds to the scheme indicated.
@@ -100,19 +98,18 @@ The decorators will restrict each function of the views to users with the specif
 
 ### Class
 
-![alt text](img/image-4.png)
+
 
 Each class has the respective CRUD operations for the collection they point to.
 
 ## Endpoints
 
-![alt text](img/image-5.png)
+
 
 The follow endpoints call the specific class of a model:
 * registers, category, holders, consumers, admin, policy, data, schema, count
 -------------------------------------------------------------------------------------------------------------------------
 
-![alt text](img/image-6.png)
 
 The follow endpoints call the specific function that their name said (except "api/"):
 
